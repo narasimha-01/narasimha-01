@@ -1,103 +1,92 @@
-<h1 align="center">Narasimha Lakkimsetty</h1>
-<h3 align="center">VLSI Design & Verification Engineer (Aspirant)</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/lakkimsetty-lakshmi-narasimha-swamy-2a4910341">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://www.instagram.com/narasimhalakkimsetty">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-  <a href="mailto:narasimhalakkimsetty@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+<h1>LAKKIMSETTY LAKSHMI NARASIMHA SWAMY</h1>
+<p><strong>RTL Design, Functional Verification & Embedded Systems Engineer</strong></p>
+
+<code>B.Tech ECE (2027)</code> • <code>Verilog HDL & RTL</code> • <code>Xilinx Vivado</code> • <code>Embedded Hardware</code> • <code>20K+ Community</code>
+
+<br /><br />
+
+**[🌐 Portfolio](https://portfolio-tawny-six-lxsf51x8g5.vercel.app)** &nbsp;|&nbsp; **[💼 LinkedIn](https://www.linkedin.com/in/lakkimsetty-lakshmi-narasimha-swamy-2a4910341)** &nbsp;|&nbsp; **[📸 Instagram](https://www.instagram.com/narasimhalakkimsetty)** &nbsp;|&nbsp; **[✉️ Email](mailto:narasimhalakkimsetty@gmail.com)**
+
+</div>
 
 ---
 
-## 🧠 About Me
+### `01 / 3D ISOMETRIC CONTRIBUTION ARCHITECTURE`
 
-- 🎓 B.Tech – Electronics & Communication Engineering  
-- 🔬 Focus: **VLSI Design | RTL Development | Digital Systems**  
-- ⚡ Building real-time hardware & software projects  
-- 📢 Sharing engineering knowledge through content  
-
-🎯 **Goal:** Design Verification / Physical Design Engineer  
-
----
-
-## 🛠️ Technical Skills
-
-- 💻 Verilog HDL  
-- 🔁 FSM Design  
-- 📐 Digital Logic Design  
-- 🧰 Xilinx Vivado  
-- 🐍 Python  
-- 🌐 Streamlit  
-- 🔌 Arduino & Embedded Systems  
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="3D Isometric Contributions" src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+  </picture>
+</div>
 
 ---
 
-## 🚀 Featured Projects
+### `02 / SYSTEM SPECIFICATIONS`
 
-### 🔥 Processor Thermal Controller (Verilog)
-- RTL-based thermal management system  
-- FSM implementation for control logic  
-- Verified outputs using waveform simulation  
-
----
-
-### 🛰️ Satellite Tracker (Python)
-- Real-time tracking using TLE data  
-- Built with Python + Streamlit + Skyfield  
-- Tracks ISS, ISRO & Starlink satellites  
+| Parameter | Specification |
+| :--- | :--- |
+| **Core Role** | RTL Design, Functional Verification & Embedded Systems Engineer |
+| **Education** | B.Tech in Electronics & Communication Engineering — DIET (2027) |
+| **Experience** | **RTL Coding & FPGA Design Intern** @ *Sri Shasha Prayathi Technologies*<br>**Electronic Devices Testing Trainee** @ *Skyquad Electronics* |
+| **Community** | Educating **20,000+** engineering aspirants on VLSI, Embedded & Roadmaps |
+| **Architecture** | Synthesizable Verilog RTL, Self-Checking Testbenches, RF & Microcontroller Systems |
 
 ---
 
-### 📊 Smart Investor (JavaScript)
-- Financial decision-support tool  
-- Built using core JavaScript fundamentals  
+### `03 / SILICON & EMBEDDED PROJECT MATRIX`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📡 SPECTRA — Cognitive Radio Sensing</h4>
+      <p>AI-driven wireless spectrum sensing system combining <b>RTL-SDR</b> & Random Forest ML with <b>Arduino Nano + NRF24L01</b> channel-switching nodes and a <b>Python PySide6</b> live dashboard.</p>
+      <code>Arduino</code> <code>NRF24L01</code> <code>RTL-SDR</code> <code>PySide6</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🔌 UART & SPI Protocol Verification</h4>
+      <p>Synthesizable UART (baud generator, TX, RX) verified via <code>0x55/0xAA</code> loopback testbenches and an SPI controller validated after fixing <code>sclk_prev</code> edge-detection glitches.</p>
+      <code>Verilog HDL</code> <code>Xilinx Vivado</code> <code>Functional Verification</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🔥 Processor Thermal & Charger Logic</h4>
+      <p>Low-latency FSM-based hardware thermal emergency controller with temperature monitoring alongside RTL power-regulation & shut-off logic for charger ICs.</p>
+      <code>Verilog HDL</code> <code>FSM Design</code> <code>Power IC Logic</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🛰️ Real-Time Satellite Tracker</h4>
+      <p>Live orbital tracking application built with <b>Python, Streamlit & Skyfield</b> using TLE telemetry data to track ISS, ISRO, and Starlink satellites.</p>
+      <code>Python</code> <code>Streamlit</code> <code>Skyfield</code> <code>Telemetry</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📚 Currently Learning
+### `04 / EDA & HARDWARE TOOLCHAIN`
 
-- SystemVerilog  
-- Design Verification  
-- UVM Basics  
-- Physical Design Flow  
-
----
-
-## ⚡ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,javascript,arduino"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Verilog-HDL-blue?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Vivado-Xilinx-orange?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Streamlit-App-red?style=for-the-badge"/>
-</p>
+| Layer | Stack & Tools |
+| :--- | :--- |
+| **HDL & Verification** | `Verilog HDL` `SystemVerilog` `RTL Design` `FSM Architecture` `Functional Verification` `STA` |
+| **EDA & Simulation** | `Xilinx Vivado` `Icarus Verilog` `GTKWave` `EDA Playground` |
+| **Embedded & RF** | `Arduino Uno & Nano` `NRF24L01` `RTL-SDR` `IR Sensors` `Motor Drivers` `Hardware Testing` |
+| **Software & Dev** | `C` `C++` `Python` `PySide6` `Streamlit` `JavaScript` `Git` `GitHub` `VS Code` |
 
 ---
 
-## 🎥 Content Creation
+### `05 / ACTIVE PIPELINE`
 
-- VLSI Career Guidance  
-- Internship Preparation  
-- Core Engineering Skills  
-- Real Project Building  
-
----
-
-## 🎯 Career Objective
-
-> To contribute to semiconductor industry projects in RTL Design, Design Verification, or Physical Design while continuously improving technical depth.
+- **Design Verification:** SystemVerilog Assertions (SVA) & UVM Testbench Architecture
+- **Physical Design:** RTL-to-GDSII Flow, Synthesis & Timing Closure
+- **Open-Source IP:** Publishing verified Verilog protocol & controller blocks
 
 ---
 
-<p align="center">
-  ⚡ "Designing the future, one logic block at a time."
-</p>
+<div align="center">
+  <sub><i>"Designing the future, one logic block at a time."</i></sub>
+</div>
