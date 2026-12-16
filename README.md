@@ -2,22 +2,14 @@
 
   <h1>LAKKIMSETTY LAKSHMI NARASIMHA SWAMY</h1>
   <p><b>RTL Design, Functional Verification & Embedded Systems Engineer</b></p>
-  <p>B.Tech ECE (2027) • Verilog HDL • Xilinx Vivado • Embedded Systems • 20K+ Community</p>
+  <p>B.Tech ECE (2027) • Verilog HDL • Xilinx Vivado • Co-Founder @ TapeoutX • 20K+ Community</p>
 
   <br />
 
-  <a href="https://portfolio-tawny-six-lxsf51x8g5.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/lakkimsetty-lakshmi-narasimha-swamy-2a4910341" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/narasimhalakkimsetty" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:narasimhalakkimsetty@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
+  [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://narasimha-lakkimsetty.vercel.app)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lakkimsetty-lakshmi-narasimha-swamy-2a4910341)
+  [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/narasimhalakkimsetty)
+  [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:narasimhalakkimsetty@gmail.com)
 
 </div>
 
@@ -29,6 +21,7 @@
 
 - **Education:** B.Tech in Electronics & Communication Engineering — Dadi Institute of Engineering & Technology (2027)
 - **Experience:**
+  - **Co-Founder** — *TapeoutX*
   - **RTL Coding & FPGA Design Intern** — *Sri Shasha Prayathi Technologies*
   - **Electronic Devices Testing Trainee** — *Skyquad Electronics*
 - **Focus Areas:** Verilog RTL Design, Functional Verification, Embedded Hardware & IoT
@@ -75,10 +68,10 @@
       <img src="https://img.shields.io/badge/FSM_Design-333333?style=flat-square" />
     </td>
     <td width="50%" valign="top">
-      <h4>Real-Time Satellite Tracker</h4>
-      <p>Live orbital tracking web app built with <b>Python, Streamlit & Skyfield</b> using TLE telemetry data to track ISS, ISRO, and Starlink satellites.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+      <h4>Automatic Smart Cleaning Robot</h4>
+      <p>Autonomous floor-cleaning robot powered by <b>Arduino Uno</b>, integrating IR obstacle-detection sensors, DC geared motors, and motor driver control logic on a custom circular chassis.</p>
+      <img src="https://img.shields.io/badge/Arduino_Uno-00979D?style=flat-square&logo=arduino&logoColor=white" />
+      <img src="https://img.shields.io/badge/Embedded_C-A8B9CC?style=flat-square&logo=c&logoColor=black" />
     </td>
   </tr>
 </table>
